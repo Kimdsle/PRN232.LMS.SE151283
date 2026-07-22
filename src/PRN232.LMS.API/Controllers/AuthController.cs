@@ -12,6 +12,7 @@ namespace PRN232.LMS.API.Controllers;
 [ApiController]
 [ApiVersionNeutral]
 [Route("api/auth")]
+[Route("api/v1/auth")]
 public class AuthController : ControllerBase
 {
     private readonly IAuthService _authService;

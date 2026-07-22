@@ -13,6 +13,7 @@ namespace PRN232.LMS.API.Controllers;
 [ApiController]
 [ApiVersion("1.0")]
 [Route("api/v{version:apiVersion}/[controller]")]
+[Authorize]
 public class SemestersController : ControllerBase
 {
     private readonly ISemesterService _service;
